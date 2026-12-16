@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//MR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:आकाश आणि निधी – विवाह सो
+ हळे
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-wedding-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – विवाह
+  सोहळा
+DTSTART:20270126T050100Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:आयुष्यभराच्या सहप
+ ्रवासाची सुरुवात. समाप्तीच
+ ी वेळ नंतर जाहीर केली जाईल. प
+ ारंपरिक पोशाख.
+END:VEVENT
+END:VCALENDAR

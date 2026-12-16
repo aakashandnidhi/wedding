@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//MR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:आकाश आणि निधी – विवाह सो
+ हळे
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-return-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – मुंबई
+ कडे परतीचा प्रवास
+DTSTART:20270126T154500Z
+DTEND:20270126T183500Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:पुन्हा मुंबईकडे. आग
+ मन दुसऱ्या दिवशी.
+END:VEVENT
+END:VCALENDAR

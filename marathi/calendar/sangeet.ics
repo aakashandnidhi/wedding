@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//MR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:आकाश आणि निधी – विवाह सो
+ हळे
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-sangeet-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – संगीत
+  सोहळा
+DTSTART:20270125T133000Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:ही रात्र नृत्याच्य
+ ा तालावर रंगू दे. समाप्तीची 
+ वेळ नंतर जाहीर केली जाईल. गड
+ द रंगांचा पाश्चात्त्य पोशा
+ ख.
+END:VEVENT
+END:VCALENDAR

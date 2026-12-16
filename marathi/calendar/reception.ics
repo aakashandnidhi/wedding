@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//MR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:आकाश आणि निधी – विवाह सो
+ हळे
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-reception-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – स्वाग
+ त समारंभ
+DTSTART:20270130T123000Z
+LOCATION;LANGUAGE=mr:लोटस स्काय लॉन\, अंधे
+ री\, मुंबई
+DESCRIPTION;LANGUAGE=mr:प्रेम\, हास्य आणि सह
+ वासाची एक संध्याकाळ. समाप्त
+ ीची वेळ नंतर जाहीर केली जाईल
+ .
+END:VEVENT
+END:VCALENDAR

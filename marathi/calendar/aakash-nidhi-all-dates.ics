@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//MR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:आकाश आणि निधी – विवाह सो
+ हळे
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-train-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – नागपू
+ रकडे प्रस्थान
+DTSTART:20270124T092500Z
+DTEND:20270125T002600Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:आगमन दुसऱ्या दिवशी.
+END:VEVENT
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-engagement-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – साखरप
+ ुडा
+DTSTART:20270125T053000Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:परंपरेच्या आशीर्व
+ ादाने एकमेकांना दिलेले वचन. 
+ समाप्तीची वेळ नंतर जाहीर के
+ ली जाईल.
+END:VEVENT
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-haldi-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – हळद
+DTSTART:20270125T113000Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:समाप्तीची वेळ नंतर 
+ जाहीर केली जाईल. मुख्य रंग – 
+ ॲक्वा स्प्लॅश. इतर फिकट छटा 
+ – गुलाबी\, हिरवा आणि पिवळा.
+END:VEVENT
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-sangeet-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – संगीत
+  सोहळा
+DTSTART:20270125T133000Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:ही रात्र नृत्याच्य
+ ा तालावर रंगू दे. समाप्तीची 
+ वेळ नंतर जाहीर केली जाईल. गड
+ द रंगांचा पाश्चात्त्य पोशा
+ ख.
+END:VEVENT
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-wedding-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – विवाह
+  सोहळा
+DTSTART:20270126T050100Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:आयुष्यभराच्या सहप
+ ्रवासाची सुरुवात. समाप्तीच
+ ी वेळ नंतर जाहीर केली जाईल. प
+ ारंपरिक पोशाख.
+END:VEVENT
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-return-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – मुंबई
+ कडे परतीचा प्रवास
+DTSTART:20270126T154500Z
+DTEND:20270126T183500Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:पुन्हा मुंबईकडे. आग
+ मन दुसऱ्या दिवशी.
+END:VEVENT
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-pooja-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – श्री 
+ सत्यनारायण पूजा
+DTSTART:20270127T123000Z
+LOCATION;LANGUAGE=mr:ॲक्मी बुलेवार्ड\, जो
+ गेश्वरी\, मुंबई
+DESCRIPTION;LANGUAGE=mr:समाप्तीची वेळ नंतर 
+ जाहीर केली जाईल.
+END:VEVENT
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-reception-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – स्वाग
+ त समारंभ
+DTSTART:20270130T123000Z
+LOCATION;LANGUAGE=mr:लोटस स्काय लॉन\, अंधे
+ री\, मुंबई
+DESCRIPTION;LANGUAGE=mr:प्रेम\, हास्य आणि सह
+ वासाची एक संध्याकाळ. समाप्त
+ ीची वेळ नंतर जाहीर केली जाईल
+ .
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//MR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:आकाश आणि निधी – विवाह सो
+ हळे
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-mr-haldi-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY;LANGUAGE=mr:आकाश आणि निधी – हळद
+DTSTART:20270125T113000Z
+LOCATION;LANGUAGE=mr:परंपरा लॉन\, नागपूर
+DESCRIPTION;LANGUAGE=mr:समाप्तीची वेळ नंतर 
+ जाहीर केली जाईल. मुख्य रंग – 
+ ॲक्वा स्प्लॅश. इतर फिकट छटा 
+ – गुलाबी\, हिरवा आणि पिवळा.
+END:VEVENT
+END:VCALENDAR
