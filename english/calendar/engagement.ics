@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Aakash & Nidhi - Wedding Celebrations
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-engagement-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY:Aakash & Nidhi - Engagement
+DTSTART:20270125T053000Z
+LOCATION:Parampara Lawn\, Nagpur
+DESCRIPTION:A promise\, blessed by tradition. End time to be announced.
+END:VEVENT
+END:VCALENDAR

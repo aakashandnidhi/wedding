@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Aakash & Nidhi - Wedding Celebrations
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-return-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY:Aakash & Nidhi - Return Travel
+DTSTART:20270126T154500Z
+DTEND:20270126T183500Z
+LOCATION:Parampara Lawn\, Nagpur
+DESCRIPTION:Back to Mumbai. Arrival is the next day.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Aakash & Nidhi - Wedding Celebrations
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-train-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY:Aakash & Nidhi - Travel
+DTSTART:20270124T092500Z
+DTEND:20270125T002600Z
+LOCATION:Parampara Lawn\, Nagpur
+DESCRIPTION:Arrival is the next day.
+END:VEVENT
+END:VCALENDAR

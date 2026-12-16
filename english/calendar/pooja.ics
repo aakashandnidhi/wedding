@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Aakash & Nidhi - Wedding Celebrations
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-pooja-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY:Aakash & Nidhi - Satyanarayan Pooja
+DTSTART:20270127T123000Z
+LOCATION:Acme Boulevard\, Jogeshwari\, Mumbai
+DESCRIPTION:End time to be announced.
+END:VEVENT
+END:VCALENDAR

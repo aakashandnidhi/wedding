@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Aakash & Nidhi - Wedding Celebrations
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-haldi-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY:Aakash & Nidhi - Haldi
+DTSTART:20270125T113000Z
+LOCATION:Parampara Lawn\, Nagpur
+DESCRIPTION:End time to be announced. Theme Colour: Aqua Splash. Other Colo
+ urs – Pastel: Pink\, Green and Yellow.
+END:VEVENT
+END:VCALENDAR

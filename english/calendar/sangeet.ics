@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Nidhi//Wedding Celebrations//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Aakash & Nidhi - Wedding Celebrations
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:aakash-nidhi-sangeet-2027@wedding-invite
+DTSTAMP:20261214T000000Z
+SUMMARY:Aakash & Nidhi - Sangeet
+DTSTART:20270125T133000Z
+LOCATION:Parampara Lawn\, Nagpur
+DESCRIPTION:The night is ours to dance away. End time to be announced. West
+ ern · Darker Colours
+END:VEVENT
+END:VCALENDAR
